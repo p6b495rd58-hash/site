@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERVALTIN | Premium Arcade</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main-shell">
+        <header>
+            <h1 class="logo">ERV<span>ALTIN</span></h1>
+            <p class="tagline">Geleceğin Arcade Dünyası</p>
+        </header>
+
+        <div id="selection-screen" class="grid-container">
+            <div class="game-card" onclick="init('snake')">
+                <div class="card-icon">🐍</div>
+                <h3>SNAKE PRO</h3>
+                <p>Yedikçe büyür ve hızlanır!</p>
+            </div>
+            <div class="game-card" onclick="init('car')">
+                <div class="card-icon">🏎️</div>
+                <h3>NEON RACER</h3>
+                <p>Kayarak makas at, hayatta kal!</p>
+            </div>
+            <div class="game-card" onclick="init('memory')">
+                <div class="card-icon">🧠</div>
+                <h3>CYBER MEMORY</h3>
+                <p>Zihnini test et!</p>
+            </div>
+        </div>
+
+        <div id="game-display" style="display: none;">
+            <div class="dashboard">
+                <div class="stat">SKOR: <span id="score">0</span></div>
+                <button class="back-btn" onclick="backToMenu()">🏠 MENÜ</button>
+                <div class="stat">EN YÜKSEK: <span id="high-score">0</span></div>
+            </div>
+            <div class="stage">
+                <canvas id="gameCanvas" width="400" height="500"></canvas>
+                <div id="overlay"><div id="overlay-content"></div></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
